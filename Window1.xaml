@@ -1,0 +1,61 @@
+﻿<Window x:Class="WpfApp6.Window1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp6"
+        mc:Ignorable="d"
+        Title="Window1" 
+        Height="700" 
+        Width="500">
+    <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="imagenes/bol.png" Stretch="Fill" Opacity="0.8"/>
+        </Grid.Background>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="150"/>
+        </Grid.RowDefinitions>
+
+        <Label x:Name="lblNombres" Content="Nombres" Grid.Row="1" Grid.Column="0" HorizontalAlignment="Center" FontWeight="Bold" FontSize="20"/>
+        <Label x:Name="lblApPaterno" Content="Ap.Paterno" Grid.Row="2" Grid.Column="0" HorizontalAlignment="Center" FontWeight="Bold" FontSize="20"/>
+        <Label x:Name="lblApMaterno" Content="Ap.Materno" Grid.Row="3" Grid.Column="0" HorizontalAlignment="Center" FontWeight="Bold" FontSize="20"/>
+        <Label x:Name="lblEmail" Content="E-mail" Grid.Row="4" Grid.Column="0" HorizontalAlignment="Center" FontWeight="Bold" FontSize="20"/>
+        <Label x:Name="lblCelular" Content="Celular" Grid.Row="5" Grid.Column="0" HorizontalAlignment="Center" FontWeight="Bold" FontSize="20"/>
+        <Label x:Name="lblAnioNac" Content="Año de Nac." Grid.Row="6" Grid.Column="0" HorizontalAlignment="Center" FontWeight="Bold" FontSize="20"/>
+        <Label x:Name="lblContraseña" Content="Contraseña" Grid.Row="7" Grid.Column="0" HorizontalAlignment="Center" FontWeight="Bold" FontSize="20"/>
+
+        <TextBox x:Name="txtNombres" Grid.Row="1" Grid.Column="1" Height="49" Width="200" PreviewTextInput="txtNombres_PreviewTextInput" />
+        <TextBox x:Name="txtApPaterno" Grid.Row="2" Grid.Column="1" Height="49" Width="200" PreviewTextInput="txtApPaterno_PreviewTextInput"/>
+        <TextBox x:Name="txtApMaterno" Grid.Row="3" Grid.Column="1" Height="49" Width="200" PreviewTextInput="txtApMaterno_PreviewTextInput"/>
+        <TextBox x:Name="txtEmail" Grid.Row="4" Grid.Column="1" Height="49" Width="200" PreviewTextInput="txtEmail_PreviewTextInput"/>
+        <TextBox x:Name="txtCelular" Grid.Row="5" Grid.Column="1" Height="49" Width="200" PreviewTextInput="txtCelular_PreviewTextInput"/>
+        <TextBox x:Name="txtAnioNac" Grid.Row="6" Grid.Column="1" Height="49" Width="200" PreviewTextInput="txtCelular_PreviewTextInput"/>
+
+        <PasswordBox x:Name="pwdContraseña" Grid.Row="7" Grid.Column="1" Height="49" Width="200"/>
+
+        <Button x:Name="btnLimpiar" Content="Limpiar" Grid.Row="8" Grid.Column="0" Height="49" Width="200" FontWeight="Bold" FontSize="20" Click="btnLimpiar_Click" HorizontalAlignment="Center"/>
+        <Button x:Name="btnAceptar" Content="Aceptar" Grid.Row="8" Grid.Column="1" Height="49" Width="200" FontWeight="Bold" FontSize="20" Click="btnAceptar_Click" HorizontalAlignment="Center"/>
+
+        <Label x:Name="lblMensajes" Grid.Row="9" Grid.ColumnSpan="2" HorizontalContentAlignment="Center" FontWeight="Bold" FontSize="16"/>
+
+        <StackPanel x:Name="total" Grid.Row="10" Grid.ColumnSpan="2" Background="Azure">
+            <TextBox x:Name="txtResumen" Height="140" IsReadOnly="True" TextWrapping="Wrap"/>
+        </StackPanel>
+    </Grid>
+</Window>
